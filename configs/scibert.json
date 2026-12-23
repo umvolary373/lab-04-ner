@@ -1,0 +1,17 @@
+{
+  "experiment": "E0.2_scibert",
+  "model_name": "allenai/scibert_scivocab_uncased",
+  "scheme": "BIO",
+  "subtoken_strategy": "first_subtoken_label_rest_I_special_minus100",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 10,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "seeds": [
+    42
+  ],
+  "selection_metric": "val_entity_micro_f1_then_critical_recall"
+}

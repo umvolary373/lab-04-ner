@@ -1,0 +1,101 @@
+{
+  "seed": 42,
+  "total_records": 250,
+  "splits": {
+    "train": 162,
+    "val": 40,
+    "test": 48
+  },
+  "negative_records_total": 57,
+  "negative_by_split": {
+    "train": 36,
+    "val": 10,
+    "test": 11
+  },
+  "total_entities": 844,
+  "entities_total_by_class": {
+    "ИМЯ": 130,
+    "ДАТА": 130,
+    "ТЕЛЕФОН": 103,
+    "ПОЧТА": 76,
+    "ИДЕНТИФИКАТОР": 91,
+    "МЕСТО": 113,
+    "ОРГАНИЗАЦИЯ": 100,
+    "ВОЗРАСТ": 101
+  },
+  "entities_by_split": {
+    "train": {
+      "ИМЯ": 84,
+      "ДАТА": 84,
+      "ТЕЛЕФОН": 70,
+      "ПОЧТА": 42,
+      "ИДЕНТИФИКАТОР": 56,
+      "МЕСТО": 70,
+      "ОРГАНИЗАЦИЯ": 56,
+      "ВОЗРАСТ": 56
+    },
+    "val": {
+      "ИМЯ": 30,
+      "ДАТА": 20,
+      "ТЕЛЕФОН": 10,
+      "ПОЧТА": 10,
+      "ИДЕНТИФИКАТОР": 10,
+      "МЕСТО": 20,
+      "ОРГАНИЗАЦИЯ": 30,
+      "ВОЗРАСТ": 20
+    },
+    "test": {
+      "ИМЯ": 16,
+      "ДАТА": 26,
+      "ТЕЛЕФОН": 23,
+      "ПОЧТА": 24,
+      "ИДЕНТИФИКАТОР": 25,
+      "МЕСТО": 23,
+      "ОРГАНИЗАЦИЯ": 14,
+      "ВОЗРАСТ": 25
+    }
+  },
+  "groups_by_split": {
+    "train": [
+      "neg_t01",
+      "neg_t02",
+      "neg_t03",
+      "neg_t04",
+      "neg_t05",
+      "neg_t06",
+      "pos_t01",
+      "pos_t02",
+      "pos_t03",
+      "pos_t04",
+      "pos_t05",
+      "pos_t06",
+      "pos_t07",
+      "pos_t08",
+      "pos_t09"
+    ],
+    "val": [
+      "neg_t07",
+      "neg_t08",
+      "pos_t10",
+      "pos_t11",
+      "pos_t12"
+    ],
+    "test": [
+      "hard_01_long_overflow",
+      "hard_02_long_overflow_2",
+      "hard_03_rare_subtokens",
+      "hard_04_ambig_nums",
+      "hard_05_regex_conflict",
+      "hard_06_clinical_eponyms",
+      "hard_07_initials_wraps",
+      "hard_08_nested_quotes",
+      "neg_t09",
+      "neg_t10",
+      "pos_t13",
+      "pos_t14",
+      "pos_t15"
+    ]
+  },
+  "disjoint_lexical_pools": true,
+  "hard_test_records": 8
+}
