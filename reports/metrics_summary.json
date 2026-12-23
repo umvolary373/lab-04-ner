@@ -1,0 +1,1894 @@
+{
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "transformers": "5.27.1",
+    "numpy": "2.5.5"
+  },
+  "regex": {
+    "name": "E0.1_regex",
+    "covered_classes": [
+      "ПОЧТА",
+      "ТЕЛЕФОН",
+      "ИДЕНТИФИКАТОР"
+    ],
+    "metrics_all_classes": {
+      "micro": {
+        "precision": 0.9841,
+        "recall": 0.3523,
+        "f1": 0.5188,
+        "tp": 62,
+        "fp": 1,
+        "fn": 114
+      },
+      "macro": {
+        "precision": 0.3698,
+        "recall": 0.325,
+        "f1": 0.3411
+      },
+      "per_class": {
+        "ИМЯ": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 16
+        },
+        "ДАТА": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 26
+        },
+        "ТЕЛЕФОН": {
+          "precision": 0.9583,
+          "recall": 1.0,
+          "f1": 0.9787,
+          "tp": 23,
+          "fp": 1,
+          "fn": 0
+        },
+        "ПОЧТА": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0
+        },
+        "ИДЕНТИФИКАТОР": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "tp": 15,
+          "fp": 0,
+          "fn": 10
+        },
+        "МЕСТО": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 23
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 14
+        },
+        "ВОЗРАСТ": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 25
+        }
+      },
+      "missed_by_class": {
+        "ИМЯ": 16,
+        "ДАТА": 26,
+        "ТЕЛЕФОН": 0,
+        "ПОЧТА": 0,
+        "ИДЕНТИФИКАТОР": 10,
+        "МЕСТО": 23,
+        "ОРГАНИЗАЦИЯ": 14,
+        "ВОЗРАСТ": 25
+      },
+      "boundary_errors": 0,
+      "pure_fn": 114,
+      "type_confusion": {},
+      "token_accuracy": null
+    },
+    "bootstrap_all_classes": {
+      "micro_f1_ci95": [
+        0.4506,
+        0.5902
+      ],
+      "micro_recall_ci95": [
+        0.2931,
+        0.4211
+      ],
+      "n_boot": 1000
+    },
+    "metrics_covered_only": {
+      "micro": {
+        "precision": 0.9841,
+        "recall": 0.8611,
+        "f1": 0.9185,
+        "tp": 62,
+        "fp": 1,
+        "fn": 10
+      },
+      "macro": {
+        "precision": 0.9861,
+        "recall": 0.8667,
+        "f1": 0.9096
+      },
+      "per_class": {
+        "ПОЧТА": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0
+        },
+        "ТЕЛЕФОН": {
+          "precision": 0.9583,
+          "recall": 1.0,
+          "f1": 0.9787,
+          "tp": 23,
+          "fp": 1,
+          "fn": 0
+        },
+        "ИДЕНТИФИКАТОР": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "tp": 15,
+          "fp": 0,
+          "fn": 10
+        }
+      },
+      "missed_by_class": {
+        "ПОЧТА": 0,
+        "ТЕЛЕФОН": 0,
+        "ИДЕНТИФИКАТОР": 10
+      },
+      "boundary_errors": 0,
+      "pure_fn": 10,
+      "type_confusion": {},
+      "token_accuracy": null
+    }
+  },
+  "scibert": {
+    "exp_tag": "E0.2_scibert_seed42",
+    "experiment": "E0.2_scibert",
+    "model_name": "allenai/scibert_scivocab_uncased",
+    "model_commit_hash": null,
+    "tokenizer_class": "BertTokenizer",
+    "vocab_size": 31090,
+    "seed": 42,
+    "config": {
+      "experiment": "E0.2_scibert",
+      "model_name": "allenai/scibert_scivocab_uncased",
+      "scheme": "BIO",
+      "subtoken_strategy": "first_subtoken_label_rest_I_special_minus100",
+      "max_length": 128,
+      "batch_size": 8,
+      "epochs": 10,
+      "learning_rate": 5e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "seeds": [
+        42
+      ],
+      "selection_metric": "val_entity_micro_f1_then_critical_recall"
+    },
+    "best_epoch": 4,
+    "elapsed_sec": 47.11,
+    "test_unk_rate": 0.0992,
+    "test_unk_count": 350,
+    "test_non_special_tokens": 3529,
+    "test_truncated_records": 2,
+    "val_metrics_best": {
+      "micro": {
+        "precision": 0.5608,
+        "recall": 0.7067,
+        "f1": 0.6254,
+        "tp": 106,
+        "fp": 83,
+        "fn": 44
+      },
+      "macro": {
+        "precision": 0.7069,
+        "recall": 0.75,
+        "f1": 0.7105
+      },
+      "per_class": {
+        "ИМЯ": {
+          "precision": 0.3692,
+          "recall": 0.8,
+          "f1": 0.5053,
+          "tp": 24,
+          "fp": 41,
+          "fn": 6
+        },
+        "ДАТА": {
+          "precision": 0.6897,
+          "recall": 1.0,
+          "f1": 0.8163,
+          "tp": 20,
+          "fp": 9,
+          "fn": 0
+        },
+        "ТЕЛЕФОН": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0
+        },
+        "ПОЧТА": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0
+        },
+        "ИДЕНТИФИКАТОР": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "tp": 9,
+          "fp": 1,
+          "fn": 1
+        },
+        "МЕСТО": {
+          "precision": 0.0714,
+          "recall": 0.1,
+          "f1": 0.0833,
+          "tp": 2,
+          "fp": 26,
+          "fn": 18
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1": 0.8235,
+          "tp": 21,
+          "fp": 0,
+          "fn": 9
+        },
+        "ВОЗРАСТ": {
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1": 0.5556,
+          "tp": 10,
+          "fp": 6,
+          "fn": 10
+        }
+      },
+      "missed_by_class": {
+        "ИМЯ": 6,
+        "ДАТА": 0,
+        "ТЕЛЕФОН": 0,
+        "ПОЧТА": 0,
+        "ИДЕНТИФИКАТОР": 1,
+        "МЕСТО": 18,
+        "ОРГАНИЗАЦИЯ": 9,
+        "ВОЗРАСТ": 10
+      },
+      "boundary_errors": 26,
+      "pure_fn": 8,
+      "type_confusion": {
+        "ОРГАНИЗАЦИЯ -> МЕСТО": 6,
+        "ОРГАНИЗАЦИЯ -> ИМЯ": 3,
+        "МЕСТО -> ИМЯ": 1
+      },
+      "token_accuracy": 0.868
+    },
+    "test_metrics": {
+      "micro": {
+        "precision": 0.552,
+        "recall": 0.6932,
+        "f1": 0.6146,
+        "tp": 122,
+        "fp": 99,
+        "fn": 54
+      },
+      "macro": {
+        "precision": 0.571,
+        "recall": 0.6697,
+        "f1": 0.6077
+      },
+      "per_class": {
+        "ИМЯ": {
+          "precision": 0.2162,
+          "recall": 0.5,
+          "f1": 0.3019,
+          "tp": 8,
+          "fp": 29,
+          "fn": 8
+        },
+        "ДАТА": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 26,
+          "fp": 0,
+          "fn": 0
+        },
+        "ТЕЛЕФОН": {
+          "precision": 0.9545,
+          "recall": 0.913,
+          "f1": 0.9333,
+          "tp": 21,
+          "fp": 1,
+          "fn": 2
+        },
+        "ПОЧТА": {
+          "precision": 0.3636,
+          "recall": 0.3333,
+          "f1": 0.3478,
+          "tp": 8,
+          "fp": 14,
+          "fn": 16
+        },
+        "ИДЕНТИФИКАТОР": {
+          "precision": 0.5588,
+          "recall": 0.76,
+          "f1": 0.6441,
+          "tp": 19,
+          "fp": 15,
+          "fn": 6
+        },
+        "МЕСТО": {
+          "precision": 0.3,
+          "recall": 0.3913,
+          "f1": 0.3396,
+          "tp": 9,
+          "fp": 21,
+          "fn": 14
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "precision": 0.3182,
+          "recall": 0.5,
+          "f1": 0.3889,
+          "tp": 7,
+          "fp": 15,
+          "fn": 7
+        },
+        "ВОЗРАСТ": {
+          "precision": 0.8571,
+          "recall": 0.96,
+          "f1": 0.9057,
+          "tp": 24,
+          "fp": 4,
+          "fn": 1
+        }
+      },
+      "missed_by_class": {
+        "ИМЯ": 8,
+        "ДАТА": 0,
+        "ТЕЛЕФОН": 2,
+        "ПОЧТА": 16,
+        "ИДЕНТИФИКАТОР": 6,
+        "МЕСТО": 14,
+        "ОРГАНИЗАЦИЯ": 7,
+        "ВОЗРАСТ": 1
+      },
+      "boundary_errors": 43,
+      "pure_fn": 11,
+      "type_confusion": {},
+      "token_accuracy": 0.8847
+    },
+    "test_bootstrap": {
+      "micro_f1_ci95": [
+        0.5438,
+        0.6813
+      ],
+      "micro_recall_ci95": [
+        0.6125,
+        0.7737
+      ],
+      "n_boot": 1000
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.587,
+        "val_micro_p": 0.161,
+        "val_micro_r": 0.1267,
+        "val_micro_f1": 0.1418,
+        "val_macro_f1": 0.1283,
+        "val_crit_recall": 0.125,
+        "val_token_acc": 0.6355
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2917,
+        "val_micro_p": 0.3436,
+        "val_micro_r": 0.3733,
+        "val_micro_f1": 0.3578,
+        "val_macro_f1": 0.3934,
+        "val_crit_recall": 0.4333,
+        "val_token_acc": 0.7799
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0268,
+        "val_micro_p": 0.5633,
+        "val_micro_r": 0.5933,
+        "val_micro_f1": 0.5779,
+        "val_macro_f1": 0.6531,
+        "val_crit_recall": 0.875,
+        "val_token_acc": 0.8641
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0063,
+        "val_micro_p": 0.5608,
+        "val_micro_r": 0.7067,
+        "val_micro_f1": 0.6254,
+        "val_macro_f1": 0.7105,
+        "val_crit_recall": 0.925,
+        "val_token_acc": 0.868
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.003,
+        "val_micro_p": 0.5663,
+        "val_micro_r": 0.6267,
+        "val_micro_f1": 0.5949,
+        "val_macro_f1": 0.6774,
+        "val_crit_recall": 0.8917,
+        "val_token_acc": 0.8618
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0016,
+        "val_micro_p": 0.5412,
+        "val_micro_r": 0.7,
+        "val_micro_f1": 0.6105,
+        "val_macro_f1": 0.7245,
+        "val_crit_recall": 0.9167,
+        "val_token_acc": 0.8772
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0011,
+        "val_micro_p": 0.5106,
+        "val_micro_r": 0.64,
+        "val_micro_f1": 0.568,
+        "val_macro_f1": 0.6785,
+        "val_crit_recall": 0.9167,
+        "val_token_acc": 0.8618
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.001,
+        "val_micro_p": 0.5056,
+        "val_micro_r": 0.6067,
+        "val_micro_f1": 0.5515,
+        "val_macro_f1": 0.6599,
+        "val_crit_recall": 0.9,
+        "val_token_acc": 0.8595
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0009,
+        "val_micro_p": 0.5172,
+        "val_micro_r": 0.6,
+        "val_micro_f1": 0.5556,
+        "val_macro_f1": 0.6561,
+        "val_crit_recall": 0.9,
+        "val_token_acc": 0.8595
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0008,
+        "val_micro_p": 0.5233,
+        "val_micro_r": 0.6,
+        "val_micro_f1": 0.559,
+        "val_macro_f1": 0.6572,
+        "val_crit_recall": 0.9,
+        "val_token_acc": 0.8579
+      }
+    ],
+    "subtoken_probes": {
+      "Швальбенштейн-Кронштадтский": [
+        "[UNK]",
+        "-",
+        "[UNK]"
+      ],
+      "кардиоревматологии": [
+        "[UNK]"
+      ],
+      "Петропавловск-Камчатский": [
+        "п",
+        "##ет",
+        "##ро",
+        "##п",
+        "##а",
+        "##в",
+        "##л",
+        "##о",
+        "##в",
+        "##с",
+        "##к",
+        "-",
+        "[UNK]"
+      ],
+      "Брунеллески-Завадскому": [
+        "[UNK]",
+        "-",
+        "[UNK]"
+      ],
+      "полис": [
+        "по",
+        "##ли",
+        "##с"
+      ],
+      "example@sandbox.invalid": [
+        "example",
+        "@",
+        "sand",
+        "##box",
+        ".",
+        "invalid"
+      ]
+    }
+  },
+  "rubert_runs": [
+    {
+      "exp_tag": "E1_rubert_seed42",
+      "experiment": "E1_rubert",
+      "model_name": "DeepPavlov/rubert-base-cased",
+      "model_commit_hash": null,
+      "tokenizer_class": "BertTokenizer",
+      "vocab_size": 119547,
+      "seed": 42,
+      "config": {
+        "experiment": "E1_rubert",
+        "model_name": "DeepPavlov/rubert-base-cased",
+        "scheme": "BIO",
+        "subtoken_strategy": "first_subtoken_label_rest_I_special_minus100",
+        "max_length": 128,
+        "batch_size": 8,
+        "epochs": 10,
+        "learning_rate": 5e-05,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "selection_metric": "val_entity_micro_f1_then_critical_recall"
+      },
+      "best_epoch": 2,
+      "elapsed_sec": 48.41,
+      "test_unk_rate": 0.0,
+      "test_unk_count": 0,
+      "test_non_special_tokens": 2374,
+      "test_truncated_records": 2,
+      "val_metrics_best": {
+        "micro": {
+          "precision": 0.9363,
+          "recall": 0.98,
+          "f1": 0.9577,
+          "tp": 147,
+          "fp": 10,
+          "fn": 3
+        },
+        "macro": {
+          "precision": 0.9646,
+          "recall": 0.9875,
+          "f1": 0.9749
+        },
+        "per_class": {
+          "ИМЯ": {
+            "precision": 0.7838,
+            "recall": 0.9667,
+            "f1": 0.8657,
+            "tp": 29,
+            "fp": 8,
+            "fn": 1
+          },
+          "ДАТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0
+          },
+          "ТЕЛЕФОН": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ПОЧТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ИДЕНТИФИКАТОР": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "МЕСТО": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "precision": 0.9333,
+            "recall": 0.9333,
+            "f1": 0.9333,
+            "tp": 28,
+            "fp": 2,
+            "fn": 2
+          },
+          "ВОЗРАСТ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "missed_by_class": {
+          "ИМЯ": 1,
+          "ДАТА": 0,
+          "ТЕЛЕФОН": 0,
+          "ПОЧТА": 0,
+          "ИДЕНТИФИКАТОР": 0,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 2,
+          "ВОЗРАСТ": 0
+        },
+        "boundary_errors": 3,
+        "pure_fn": 0,
+        "type_confusion": {},
+        "token_accuracy": 0.9784
+      },
+      "test_metrics": {
+        "micro": {
+          "precision": 0.8525,
+          "recall": 0.8864,
+          "f1": 0.8691,
+          "tp": 156,
+          "fp": 27,
+          "fn": 20
+        },
+        "macro": {
+          "precision": 0.8399,
+          "recall": 0.8757,
+          "f1": 0.8557
+        },
+        "per_class": {
+          "ИМЯ": {
+            "precision": 0.5,
+            "recall": 0.625,
+            "f1": 0.5556,
+            "tp": 10,
+            "fp": 10,
+            "fn": 6
+          },
+          "ДАТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 26,
+            "fp": 0,
+            "fn": 0
+          },
+          "ТЕЛЕФОН": {
+            "precision": 0.84,
+            "recall": 0.913,
+            "f1": 0.875,
+            "tp": 21,
+            "fp": 4,
+            "fn": 2
+          },
+          "ПОЧТА": {
+            "precision": 0.9565,
+            "recall": 0.9167,
+            "f1": 0.9362,
+            "tp": 22,
+            "fp": 1,
+            "fn": 2
+          },
+          "ИДЕНТИФИКАТОР": {
+            "precision": 0.88,
+            "recall": 0.88,
+            "f1": 0.88,
+            "tp": 22,
+            "fp": 3,
+            "fn": 3
+          },
+          "МЕСТО": {
+            "precision": 0.8182,
+            "recall": 0.7826,
+            "f1": 0.8,
+            "tp": 18,
+            "fp": 4,
+            "fn": 5
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "precision": 0.7647,
+            "recall": 0.9286,
+            "f1": 0.8387,
+            "tp": 13,
+            "fp": 4,
+            "fn": 1
+          },
+          "ВОЗРАСТ": {
+            "precision": 0.96,
+            "recall": 0.96,
+            "f1": 0.96,
+            "tp": 24,
+            "fp": 1,
+            "fn": 1
+          }
+        },
+        "missed_by_class": {
+          "ИМЯ": 6,
+          "ДАТА": 0,
+          "ТЕЛЕФОН": 2,
+          "ПОЧТА": 2,
+          "ИДЕНТИФИКАТОР": 3,
+          "МЕСТО": 5,
+          "ОРГАНИЗАЦИЯ": 1,
+          "ВОЗРАСТ": 1
+        },
+        "boundary_errors": 10,
+        "pure_fn": 10,
+        "type_confusion": {},
+        "token_accuracy": 0.9508
+      },
+      "test_bootstrap": {
+        "micro_f1_ci95": [
+          0.8123,
+          0.9201
+        ],
+        "micro_recall_ci95": [
+          0.8083,
+          0.9526
+        ],
+        "n_boot": 1000
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.6667,
+          "val_micro_p": 0.6857,
+          "val_micro_r": 0.64,
+          "val_micro_f1": 0.6621,
+          "val_macro_f1": 0.6429,
+          "val_crit_recall": 0.8083,
+          "val_token_acc": 0.8278
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.2179,
+          "val_micro_p": 0.9363,
+          "val_micro_r": 0.98,
+          "val_micro_f1": 0.9577,
+          "val_macro_f1": 0.9749,
+          "val_crit_recall": 0.9917,
+          "val_token_acc": 0.9784
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0166,
+          "val_micro_p": 0.8795,
+          "val_micro_r": 0.9733,
+          "val_micro_f1": 0.9241,
+          "val_macro_f1": 0.9427,
+          "val_crit_recall": 0.975,
+          "val_token_acc": 0.9768
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.0051,
+          "val_micro_p": 0.869,
+          "val_micro_r": 0.9733,
+          "val_micro_f1": 0.9182,
+          "val_macro_f1": 0.9334,
+          "val_crit_recall": 0.975,
+          "val_token_acc": 0.9768
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.0035,
+          "val_micro_p": 0.8802,
+          "val_micro_r": 0.98,
+          "val_micro_f1": 0.9274,
+          "val_macro_f1": 0.9422,
+          "val_crit_recall": 0.975,
+          "val_token_acc": 0.9799
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.0028,
+          "val_micro_p": 0.8855,
+          "val_micro_r": 0.98,
+          "val_micro_f1": 0.9304,
+          "val_macro_f1": 0.9471,
+          "val_crit_recall": 0.975,
+          "val_token_acc": 0.9807
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.0025,
+          "val_micro_p": 0.8855,
+          "val_micro_r": 0.98,
+          "val_micro_f1": 0.9304,
+          "val_macro_f1": 0.9471,
+          "val_crit_recall": 0.975,
+          "val_token_acc": 0.9807
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.0034,
+          "val_micro_p": 0.9024,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9427,
+          "val_macro_f1": 0.968,
+          "val_crit_recall": 1.0,
+          "val_token_acc": 0.983
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.0023,
+          "val_micro_p": 0.9024,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9427,
+          "val_macro_f1": 0.968,
+          "val_crit_recall": 1.0,
+          "val_token_acc": 0.983
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.0021,
+          "val_micro_p": 0.9024,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9427,
+          "val_macro_f1": 0.968,
+          "val_crit_recall": 1.0,
+          "val_token_acc": 0.983
+        }
+      ],
+      "subtoken_probes": {
+        "Швальбенштейн-Кронштадтский": [
+          "Шв",
+          "##аль",
+          "##бен",
+          "##штейн",
+          "-",
+          "Кронштадт",
+          "##ский"
+        ],
+        "кардиоревматологии": [
+          "карди",
+          "##оре",
+          "##в",
+          "##мато",
+          "##логи",
+          "##и"
+        ],
+        "Петропавловск-Камчатский": [
+          "Петропавловск",
+          "-",
+          "Камчатский"
+        ],
+        "Брунеллески-Завадскому": [
+          "Брун",
+          "##елле",
+          "##ски",
+          "-",
+          "Завад",
+          "##скому"
+        ],
+        "полис": [
+          "полис"
+        ],
+        "example@sandbox.invalid": [
+          "ex",
+          "##amp",
+          "##le",
+          "@",
+          "san",
+          "##d",
+          "##box",
+          ".",
+          "in",
+          "##val",
+          "##id"
+        ]
+      }
+    },
+    {
+      "exp_tag": "E1_rubert_seed43",
+      "experiment": "E1_rubert",
+      "model_name": "DeepPavlov/rubert-base-cased",
+      "model_commit_hash": null,
+      "tokenizer_class": "BertTokenizer",
+      "vocab_size": 119547,
+      "seed": 43,
+      "config": {
+        "experiment": "E1_rubert",
+        "model_name": "DeepPavlov/rubert-base-cased",
+        "scheme": "BIO",
+        "subtoken_strategy": "first_subtoken_label_rest_I_special_minus100",
+        "max_length": 128,
+        "batch_size": 8,
+        "epochs": 10,
+        "learning_rate": 5e-05,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "selection_metric": "val_entity_micro_f1_then_critical_recall"
+      },
+      "best_epoch": 5,
+      "elapsed_sec": 48.93,
+      "test_unk_rate": 0.0,
+      "test_unk_count": 0,
+      "test_non_special_tokens": 2374,
+      "test_truncated_records": 2,
+      "val_metrics_best": {
+        "micro": {
+          "precision": 0.9669,
+          "recall": 0.9733,
+          "f1": 0.9701,
+          "tp": 146,
+          "fp": 5,
+          "fn": 4
+        },
+        "macro": {
+          "precision": 0.9732,
+          "recall": 0.9771,
+          "f1": 0.9751
+        },
+        "per_class": {
+          "ИМЯ": {
+            "precision": 0.9355,
+            "recall": 0.9667,
+            "f1": 0.9508,
+            "tp": 29,
+            "fp": 2,
+            "fn": 1
+          },
+          "ДАТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0
+          },
+          "ТЕЛЕФОН": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ПОЧТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ИДЕНТИФИКАТОР": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "МЕСТО": {
+            "precision": 0.85,
+            "recall": 0.85,
+            "f1": 0.85,
+            "tp": 17,
+            "fp": 3,
+            "fn": 3
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 30,
+            "fp": 0,
+            "fn": 0
+          },
+          "ВОЗРАСТ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "missed_by_class": {
+          "ИМЯ": 1,
+          "ДАТА": 0,
+          "ТЕЛЕФОН": 0,
+          "ПОЧТА": 0,
+          "ИДЕНТИФИКАТОР": 0,
+          "МЕСТО": 3,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ВОЗРАСТ": 0
+        },
+        "boundary_errors": 4,
+        "pure_fn": 0,
+        "type_confusion": {},
+        "token_accuracy": 0.9961
+      },
+      "test_metrics": {
+        "micro": {
+          "precision": 0.9111,
+          "recall": 0.9318,
+          "f1": 0.9213,
+          "tp": 164,
+          "fp": 16,
+          "fn": 12
+        },
+        "macro": {
+          "precision": 0.9022,
+          "recall": 0.9259,
+          "f1": 0.9131
+        },
+        "per_class": {
+          "ИМЯ": {
+            "precision": 0.7647,
+            "recall": 0.8125,
+            "f1": 0.7879,
+            "tp": 13,
+            "fp": 4,
+            "fn": 3
+          },
+          "ДАТА": {
+            "precision": 0.963,
+            "recall": 1.0,
+            "f1": 0.9811,
+            "tp": 26,
+            "fp": 1,
+            "fn": 0
+          },
+          "ТЕЛЕФОН": {
+            "precision": 0.913,
+            "recall": 0.913,
+            "f1": 0.913,
+            "tp": 21,
+            "fp": 2,
+            "fn": 2
+          },
+          "ПОЧТА": {
+            "precision": 1.0,
+            "recall": 0.9167,
+            "f1": 0.9565,
+            "tp": 22,
+            "fp": 0,
+            "fn": 2
+          },
+          "ИДЕНТИФИКАТОР": {
+            "precision": 0.8846,
+            "recall": 0.92,
+            "f1": 0.902,
+            "tp": 23,
+            "fp": 3,
+            "fn": 2
+          },
+          "МЕСТО": {
+            "precision": 0.9565,
+            "recall": 0.9565,
+            "f1": 0.9565,
+            "tp": 22,
+            "fp": 1,
+            "fn": 1
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "precision": 0.8125,
+            "recall": 0.9286,
+            "f1": 0.8667,
+            "tp": 13,
+            "fp": 3,
+            "fn": 1
+          },
+          "ВОЗРАСТ": {
+            "precision": 0.9231,
+            "recall": 0.96,
+            "f1": 0.9412,
+            "tp": 24,
+            "fp": 2,
+            "fn": 1
+          }
+        },
+        "missed_by_class": {
+          "ИМЯ": 3,
+          "ДАТА": 0,
+          "ТЕЛЕФОН": 2,
+          "ПОЧТА": 2,
+          "ИДЕНТИФИКАТОР": 2,
+          "МЕСТО": 1,
+          "ОРГАНИЗАЦИЯ": 1,
+          "ВОЗРАСТ": 1
+        },
+        "boundary_errors": 2,
+        "pure_fn": 10,
+        "type_confusion": {},
+        "token_accuracy": 0.9545
+      },
+      "test_bootstrap": {
+        "micro_f1_ci95": [
+          0.8677,
+          0.9659
+        ],
+        "micro_recall_ci95": [
+          0.8545,
+          0.9943
+        ],
+        "n_boot": 1000
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.7211,
+          "val_micro_p": 0.7323,
+          "val_micro_r": 0.62,
+          "val_micro_f1": 0.6715,
+          "val_macro_f1": 0.5848,
+          "val_crit_recall": 0.55,
+          "val_token_acc": 0.8378
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.2183,
+          "val_micro_p": 0.9338,
+          "val_micro_r": 0.94,
+          "val_micro_f1": 0.9369,
+          "val_macro_f1": 0.9273,
+          "val_crit_recall": 0.9083,
+          "val_token_acc": 0.9884
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0186,
+          "val_micro_p": 0.9161,
+          "val_micro_r": 0.9467,
+          "val_micro_f1": 0.9311,
+          "val_macro_f1": 0.9524,
+          "val_crit_recall": 0.9583,
+          "val_token_acc": 0.99
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.0058,
+          "val_micro_p": 0.9408,
+          "val_micro_r": 0.9533,
+          "val_micro_f1": 0.947,
+          "val_macro_f1": 0.9611,
+          "val_crit_recall": 0.9667,
+          "val_token_acc": 0.9931
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.0039,
+          "val_micro_p": 0.9669,
+          "val_micro_r": 0.9733,
+          "val_micro_f1": 0.9701,
+          "val_macro_f1": 0.9751,
+          "val_crit_recall": 0.9917,
+          "val_token_acc": 0.9961
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.0038,
+          "val_micro_p": 0.9103,
+          "val_micro_r": 0.9467,
+          "val_micro_f1": 0.9281,
+          "val_macro_f1": 0.9248,
+          "val_crit_recall": 0.9083,
+          "val_token_acc": 0.9892
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.0028,
+          "val_micro_p": 0.9286,
+          "val_micro_r": 0.9533,
+          "val_micro_f1": 0.9408,
+          "val_macro_f1": 0.932,
+          "val_crit_recall": 0.9167,
+          "val_token_acc": 0.9915
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.0026,
+          "val_micro_p": 0.9226,
+          "val_micro_r": 0.9533,
+          "val_micro_f1": 0.9377,
+          "val_macro_f1": 0.9303,
+          "val_crit_recall": 0.9167,
+          "val_token_acc": 0.9907
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.0041,
+          "val_micro_p": 0.9103,
+          "val_micro_r": 0.9467,
+          "val_micro_f1": 0.9281,
+          "val_macro_f1": 0.9248,
+          "val_crit_recall": 0.9083,
+          "val_token_acc": 0.9892
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.0024,
+          "val_micro_p": 0.9103,
+          "val_micro_r": 0.9467,
+          "val_micro_f1": 0.9281,
+          "val_macro_f1": 0.9248,
+          "val_crit_recall": 0.9083,
+          "val_token_acc": 0.9892
+        }
+      ],
+      "subtoken_probes": {
+        "Швальбенштейн-Кронштадтский": [
+          "Шв",
+          "##аль",
+          "##бен",
+          "##штейн",
+          "-",
+          "Кронштадт",
+          "##ский"
+        ],
+        "кардиоревматологии": [
+          "карди",
+          "##оре",
+          "##в",
+          "##мато",
+          "##логи",
+          "##и"
+        ],
+        "Петропавловск-Камчатский": [
+          "Петропавловск",
+          "-",
+          "Камчатский"
+        ],
+        "Брунеллески-Завадскому": [
+          "Брун",
+          "##елле",
+          "##ски",
+          "-",
+          "Завад",
+          "##скому"
+        ],
+        "полис": [
+          "полис"
+        ],
+        "example@sandbox.invalid": [
+          "ex",
+          "##amp",
+          "##le",
+          "@",
+          "san",
+          "##d",
+          "##box",
+          ".",
+          "in",
+          "##val",
+          "##id"
+        ]
+      }
+    },
+    {
+      "exp_tag": "E1_rubert_seed44",
+      "experiment": "E1_rubert",
+      "model_name": "DeepPavlov/rubert-base-cased",
+      "model_commit_hash": null,
+      "tokenizer_class": "BertTokenizer",
+      "vocab_size": 119547,
+      "seed": 44,
+      "config": {
+        "experiment": "E1_rubert",
+        "model_name": "DeepPavlov/rubert-base-cased",
+        "scheme": "BIO",
+        "subtoken_strategy": "first_subtoken_label_rest_I_special_minus100",
+        "max_length": 128,
+        "batch_size": 8,
+        "epochs": 10,
+        "learning_rate": 5e-05,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.1,
+        "max_grad_norm": 1.0,
+        "seeds": [
+          42,
+          43,
+          44
+        ],
+        "selection_metric": "val_entity_micro_f1_then_critical_recall"
+      },
+      "best_epoch": 6,
+      "elapsed_sec": 48.61,
+      "test_unk_rate": 0.0,
+      "test_unk_count": 0,
+      "test_non_special_tokens": 2374,
+      "test_truncated_records": 2,
+      "val_metrics_best": {
+        "micro": {
+          "precision": 0.925,
+          "recall": 0.9867,
+          "f1": 0.9548,
+          "tp": 148,
+          "fp": 12,
+          "fn": 2
+        },
+        "macro": {
+          "precision": 0.9294,
+          "recall": 0.975,
+          "f1": 0.9503
+        },
+        "per_class": {
+          "ИМЯ": {
+            "precision": 0.8824,
+            "recall": 1.0,
+            "f1": 0.9375,
+            "tp": 30,
+            "fp": 4,
+            "fn": 0
+          },
+          "ДАТА": {
+            "precision": 0.9524,
+            "recall": 1.0,
+            "f1": 0.9756,
+            "tp": 20,
+            "fp": 1,
+            "fn": 0
+          },
+          "ТЕЛЕФОН": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ПОЧТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "ИДЕНТИФИКАТОР": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "tp": 8,
+            "fp": 2,
+            "fn": 2
+          },
+          "МЕСТО": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8889,
+            "tp": 20,
+            "fp": 5,
+            "fn": 0
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 30,
+            "fp": 0,
+            "fn": 0
+          },
+          "ВОЗРАСТ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "missed_by_class": {
+          "ИМЯ": 0,
+          "ДАТА": 0,
+          "ТЕЛЕФОН": 0,
+          "ПОЧТА": 0,
+          "ИДЕНТИФИКАТОР": 2,
+          "МЕСТО": 0,
+          "ОРГАНИЗАЦИЯ": 0,
+          "ВОЗРАСТ": 0
+        },
+        "boundary_errors": 2,
+        "pure_fn": 0,
+        "type_confusion": {},
+        "token_accuracy": 0.99
+      },
+      "test_metrics": {
+        "micro": {
+          "precision": 0.9011,
+          "recall": 0.9318,
+          "f1": 0.9162,
+          "tp": 164,
+          "fp": 18,
+          "fn": 12
+        },
+        "macro": {
+          "precision": 0.8979,
+          "recall": 0.9287,
+          "f1": 0.9114
+        },
+        "per_class": {
+          "ИМЯ": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "tp": 14,
+            "fp": 2,
+            "fn": 2
+          },
+          "ДАТА": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 26,
+            "fp": 0,
+            "fn": 0
+          },
+          "ТЕЛЕФОН": {
+            "precision": 0.9545,
+            "recall": 0.913,
+            "f1": 0.9333,
+            "tp": 21,
+            "fp": 1,
+            "fn": 2
+          },
+          "ПОЧТА": {
+            "precision": 1.0,
+            "recall": 0.9167,
+            "f1": 0.9565,
+            "tp": 22,
+            "fp": 0,
+            "fn": 2
+          },
+          "ИДЕНТИФИКАТОР": {
+            "precision": 0.7857,
+            "recall": 0.88,
+            "f1": 0.8302,
+            "tp": 22,
+            "fp": 6,
+            "fn": 3
+          },
+          "МЕСТО": {
+            "precision": 0.88,
+            "recall": 0.9565,
+            "f1": 0.9167,
+            "tp": 22,
+            "fp": 3,
+            "fn": 1
+          },
+          "ОРГАНИЗАЦИЯ": {
+            "precision": 0.7647,
+            "recall": 0.9286,
+            "f1": 0.8387,
+            "tp": 13,
+            "fp": 4,
+            "fn": 1
+          },
+          "ВОЗРАСТ": {
+            "precision": 0.9231,
+            "recall": 0.96,
+            "f1": 0.9412,
+            "tp": 24,
+            "fp": 2,
+            "fn": 1
+          }
+        },
+        "missed_by_class": {
+          "ИМЯ": 2,
+          "ДАТА": 0,
+          "ТЕЛЕФОН": 2,
+          "ПОЧТА": 2,
+          "ИДЕНТИФИКАТОР": 3,
+          "МЕСТО": 1,
+          "ОРГАНИЗАЦИЯ": 1,
+          "ВОЗРАСТ": 1
+        },
+        "boundary_errors": 2,
+        "pure_fn": 10,
+        "type_confusion": {},
+        "token_accuracy": 0.9508
+      },
+      "test_bootstrap": {
+        "micro_f1_ci95": [
+          0.8529,
+          0.9648
+        ],
+        "micro_recall_ci95": [
+          0.8432,
+          0.9942
+        ],
+        "n_boot": 1000
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.7209,
+          "val_micro_p": 0.5081,
+          "val_micro_r": 0.6267,
+          "val_micro_f1": 0.5612,
+          "val_macro_f1": 0.5362,
+          "val_crit_recall": 0.8083,
+          "val_token_acc": 0.8015
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.1813,
+          "val_micro_p": 0.9182,
+          "val_micro_r": 0.9733,
+          "val_micro_f1": 0.945,
+          "val_macro_f1": 0.9444,
+          "val_crit_recall": 0.95,
+          "val_token_acc": 0.9838
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0104,
+          "val_micro_p": 0.9068,
+          "val_micro_r": 0.9733,
+          "val_micro_f1": 0.9389,
+          "val_macro_f1": 0.9224,
+          "val_crit_recall": 0.9,
+          "val_token_acc": 0.9869
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.0044,
+          "val_micro_p": 0.8902,
+          "val_micro_r": 0.9733,
+          "val_micro_f1": 0.9299,
+          "val_macro_f1": 0.9172,
+          "val_crit_recall": 0.9,
+          "val_token_acc": 0.9846
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.0035,
+          "val_micro_p": 0.913,
+          "val_micro_r": 0.98,
+          "val_micro_f1": 0.9453,
+          "val_macro_f1": 0.9353,
+          "val_crit_recall": 0.925,
+          "val_token_acc": 0.9884
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.0026,
+          "val_micro_p": 0.925,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9548,
+          "val_macro_f1": 0.9503,
+          "val_crit_recall": 0.95,
+          "val_token_acc": 0.99
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.0023,
+          "val_micro_p": 0.925,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9548,
+          "val_macro_f1": 0.9492,
+          "val_crit_recall": 0.95,
+          "val_token_acc": 0.99
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.0023,
+          "val_micro_p": 0.9193,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9518,
+          "val_macro_f1": 0.9464,
+          "val_crit_recall": 0.95,
+          "val_token_acc": 0.9892
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.002,
+          "val_micro_p": 0.925,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9548,
+          "val_macro_f1": 0.949,
+          "val_crit_recall": 0.95,
+          "val_token_acc": 0.9892
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.002,
+          "val_micro_p": 0.925,
+          "val_micro_r": 0.9867,
+          "val_micro_f1": 0.9548,
+          "val_macro_f1": 0.949,
+          "val_crit_recall": 0.95,
+          "val_token_acc": 0.9892
+        }
+      ],
+      "subtoken_probes": {
+        "Швальбенштейн-Кронштадтский": [
+          "Шв",
+          "##аль",
+          "##бен",
+          "##штейн",
+          "-",
+          "Кронштадт",
+          "##ский"
+        ],
+        "кардиоревматологии": [
+          "карди",
+          "##оре",
+          "##в",
+          "##мато",
+          "##логи",
+          "##и"
+        ],
+        "Петропавловск-Камчатский": [
+          "Петропавловск",
+          "-",
+          "Камчатский"
+        ],
+        "Брунеллески-Завадскому": [
+          "Брун",
+          "##елле",
+          "##ски",
+          "-",
+          "Завад",
+          "##скому"
+        ],
+        "полис": [
+          "полис"
+        ],
+        "example@sandbox.invalid": [
+          "ex",
+          "##amp",
+          "##le",
+          "@",
+          "san",
+          "##d",
+          "##box",
+          ".",
+          "in",
+          "##val",
+          "##id"
+        ]
+      }
+    }
+  ],
+  "rubert_agg_3seeds": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "micro_p": {
+      "mean": 0.8882,
+      "std": 0.0313,
+      "values": [
+        0.8525,
+        0.9111,
+        0.9011
+      ]
+    },
+    "micro_r": {
+      "mean": 0.9167,
+      "std": 0.0262,
+      "values": [
+        0.8864,
+        0.9318,
+        0.9318
+      ]
+    },
+    "micro_f1": {
+      "mean": 0.9022,
+      "std": 0.0288,
+      "values": [
+        0.8691,
+        0.9213,
+        0.9162
+      ]
+    },
+    "macro_f1": {
+      "mean": 0.8934,
+      "std": 0.0327,
+      "values": [
+        0.8557,
+        0.9131,
+        0.9114
+      ]
+    },
+    "token_accuracy": {
+      "mean": 0.952,
+      "std": 0.0021,
+      "values": [
+        0.9508,
+        0.9545,
+        0.9508
+      ]
+    },
+    "fn_total": {
+      "mean": 14.6667,
+      "std": 4.6188,
+      "values": [
+        20.0,
+        12.0,
+        12.0
+      ]
+    },
+    "fp_total": {
+      "mean": 20.3333,
+      "std": 5.8595,
+      "values": [
+        27.0,
+        16.0,
+        18.0
+      ]
+    }
+  },
+  "hybrid_seed42": {
+    "name": "Extra_hybrid_rubert_regex_seed42",
+    "base_model": "E1_rubert_seed42",
+    "metrics": {
+      "micro": {
+        "precision": 0.8564,
+        "recall": 0.9148,
+        "f1": 0.8846,
+        "tp": 161,
+        "fp": 27,
+        "fn": 15
+      },
+      "macro": {
+        "precision": 0.8424,
+        "recall": 0.902,
+        "f1": 0.8695
+      },
+      "per_class": {
+        "ИМЯ": {
+          "precision": 0.5,
+          "recall": 0.625,
+          "f1": 0.5556,
+          "tp": 10,
+          "fp": 10,
+          "fn": 6
+        },
+        "ДАТА": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 26,
+          "fp": 0,
+          "fn": 0
+        },
+        "ТЕЛЕФОН": {
+          "precision": 0.8519,
+          "recall": 1.0,
+          "f1": 0.92,
+          "tp": 23,
+          "fp": 4,
+          "fn": 0
+        },
+        "ПОЧТА": {
+          "precision": 0.96,
+          "recall": 1.0,
+          "f1": 0.9796,
+          "tp": 24,
+          "fp": 1,
+          "fn": 0
+        },
+        "ИДЕНТИФИКАТОР": {
+          "precision": 0.8846,
+          "recall": 0.92,
+          "f1": 0.902,
+          "tp": 23,
+          "fp": 3,
+          "fn": 2
+        },
+        "МЕСТО": {
+          "precision": 0.8182,
+          "recall": 0.7826,
+          "f1": 0.8,
+          "tp": 18,
+          "fp": 4,
+          "fn": 5
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "precision": 0.7647,
+          "recall": 0.9286,
+          "f1": 0.8387,
+          "tp": 13,
+          "fp": 4,
+          "fn": 1
+        },
+        "ВОЗРАСТ": {
+          "precision": 0.96,
+          "recall": 0.96,
+          "f1": 0.96,
+          "tp": 24,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      "missed_by_class": {
+        "ИМЯ": 6,
+        "ДАТА": 0,
+        "ТЕЛЕФОН": 0,
+        "ПОЧТА": 0,
+        "ИДЕНТИФИКАТОР": 2,
+        "МЕСТО": 5,
+        "ОРГАНИЗАЦИЯ": 1,
+        "ВОЗРАСТ": 1
+      },
+      "boundary_errors": 10,
+      "pure_fn": 5,
+      "type_confusion": {},
+      "token_accuracy": null
+    },
+    "bootstrap": {
+      "micro_f1_ci95": [
+        0.8368,
+        0.9271
+      ],
+      "micro_recall_ci95": [
+        0.869,
+        0.9548
+      ],
+      "n_boot": 1000
+    }
+  }
+}
